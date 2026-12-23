@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c5m0bsdgrmn3e"]
 
 [ext_resource type="Script" uid="uid://cjwi4aolxlrvy" path="res://car.gd" id="1_uoj53"]
-[ext_resource type="Texture2D" uid="uid://lxsas0gje6uq" path="res://Car.png" id="2_k61xc"]
+[ext_resource type="Texture2D" uid="uid://detywxpes5jan" path="res://Tank_TopDown_Asset_By_Lesik/t34/t34_hull.png" id="2_k61xc"]
 [ext_resource type="PackedScene" uid="uid://bd7si2sqi7rqs" path="res://player.tscn" id="3_k61xc"]
 
 [node name="Car" type="Node2D" unique_id=940118350]

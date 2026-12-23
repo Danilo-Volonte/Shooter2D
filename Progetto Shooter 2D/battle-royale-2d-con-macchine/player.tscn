@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://bd7si2sqi7rqs"]
 
 [ext_resource type="Script" uid="uid://bttesfidi078" path="res://player.gd" id="1_i3pqv"]
-[ext_resource type="Texture2D" uid="uid://66o88tlvaxxt" path="res://Top_Down_Survivor/shotgun/shoot/survivor-shoot_shotgun_0.png" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://bd2b5nt1omvcg" path="res://Tank_TopDown_Asset_By_Lesik/t34/t34_turret.png" id="2_i3pqv"]
 [ext_resource type="PackedScene" uid="uid://cijfvbn8uvvkw" path="res://mirino.tscn" id="2_onrkg"]
 
 [node name="Player" type="Node2D" unique_id=1826607124]
 script = ExtResource("1_i3pqv")
 
 [node name="Persona" type="Sprite2D" parent="." unique_id=71768272]
-texture = ExtResource("1_onrkg")
+texture = ExtResource("2_i3pqv")
 
 [node name="Gun" parent="." unique_id=2101467815 instance=ExtResource("2_onrkg")]
 position = Vector2(-3, -1)
