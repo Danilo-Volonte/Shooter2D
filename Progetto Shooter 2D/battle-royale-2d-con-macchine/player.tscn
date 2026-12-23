@@ -1,11 +1,16 @@
 [gd_scene format=3 uid="uid://bd7si2sqi7rqs"]
 
-[ext_resource type="Texture2D" uid="uid://bikyxk287ja2v" path="res://icon.svg" id="1_4flbx"]
-[ext_resource type="PackedScene" uid="uid://cijfvbn8uvvkw" path="res://main.tscn" id="2_onrkg"]
+[ext_resource type="Script" uid="uid://bttesfidi078" path="res://player.gd" id="1_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://66o88tlvaxxt" path="res://Top_Down_Survivor/shotgun/shoot/survivor-shoot_shotgun_0.png" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://cijfvbn8uvvkw" path="res://mirino.tscn" id="2_onrkg"]
 
 [node name="Player" type="Node2D" unique_id=1826607124]
+script = ExtResource("1_i3pqv")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=71768272]
-texture = ExtResource("1_4flbx")
+[node name="Persona" type="Sprite2D" parent="." unique_id=71768272]
+texture = ExtResource("1_onrkg")
 
 [node name="Gun" parent="." unique_id=2101467815 instance=ExtResource("2_onrkg")]
+position = Vector2(-3, -1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=279653819]
