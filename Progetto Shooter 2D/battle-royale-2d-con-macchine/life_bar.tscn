@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b83coanwis3js"]
+
+[ext_resource type="Texture2D" uid="uid://c3npfip17evex" path="res://Immagini/Life_bar_diferent_version_asset_pack/Life bar diferent version/Assets/UI/Bar_001.png" id="1_g4mm3"]
+
+[node name="LifeBar" type="Node2D" unique_id=24104503]
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1196786346]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.5544961, 0.7222436)
+texture_under = ExtResource("1_g4mm3")
