@@ -1,7 +1,7 @@
-[gd_scene format=3 uid="uid://cbhd5ha5dtebe"]
+[gd_scene format=3 uid="uid://cijfvbn8uvvkw"]
 
-[ext_resource type="Script" path="res://gun.gd" id="1_0xm2m"]
-[ext_resource type="Texture2D" path="res://gun.png" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://doitljb0pi566" path="res://gun.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://diafexupj8qft" path="res://gun.png" id="1_ig7tw"]
 
 [node name="Gun" type="Node2D" unique_id=2101467815]
 script = ExtResource("1_0xm2m")

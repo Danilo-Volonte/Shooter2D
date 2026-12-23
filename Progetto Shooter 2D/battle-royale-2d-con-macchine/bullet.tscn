@@ -1,7 +1,7 @@
-[gd_scene format=3 uid="uid://dny2gn8elarpj"]
+[gd_scene format=3 uid="uid://2t3bttuw55mn"]
 
-[ext_resource type="Texture2D" path="res://bullets.png" id="1_v7oki"]
-[ext_resource type="Script" path="res://bullet.gd" id="1_v8qja"]
+[ext_resource type="Texture2D" uid="uid://butmuuw1enea6" path="res://bullets.png" id="1_v7oki"]
+[ext_resource type="Script" uid="uid://dgvn1c5wjobp8" path="res://bullet.gd" id="1_v8qja"]
 
 [node name="Bullet" type="Node2D" unique_id=1214811193]
 script = ExtResource("1_v8qja")
