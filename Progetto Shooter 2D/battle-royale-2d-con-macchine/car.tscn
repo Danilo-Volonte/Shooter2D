@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cjwi4aolxlrvy" path="res://car.gd" id="1_uoj53"]
 [ext_resource type="Texture2D" uid="uid://detywxpes5jan" path="res://Tank_TopDown_Asset_By_Lesik/t34/t34_hull.png" id="2_k61xc"]
 [ext_resource type="PackedScene" uid="uid://bd7si2sqi7rqs" path="res://player.tscn" id="3_k61xc"]
+[ext_resource type="PackedScene" uid="uid://b83coanwis3js" path="res://life_bar.tscn" id="4_06lh1"]
 
 [node name="Car" type="Node2D" unique_id=940118350]
 script = ExtResource("1_uoj53")
@@ -11,3 +12,5 @@ script = ExtResource("1_uoj53")
 texture = ExtResource("2_k61xc")
 
 [node name="Player" parent="." unique_id=1826607124 instance=ExtResource("3_k61xc")]
+
+[node name="LifeBar" parent="." unique_id=24104503 instance=ExtResource("4_06lh1")]

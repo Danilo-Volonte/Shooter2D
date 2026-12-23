@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://bttesfidi078" path="res://player.gd" id="1_i3pqv"]
 [ext_resource type="Texture2D" uid="uid://bd2b5nt1omvcg" path="res://Tank_TopDown_Asset_By_Lesik/t34/t34_turret.png" id="2_i3pqv"]
 [ext_resource type="PackedScene" uid="uid://cijfvbn8uvvkw" path="res://mirino.tscn" id="2_onrkg"]
-[ext_resource type="PackedScene" uid="uid://b83coanwis3js" path="res://life_bar.tscn" id="4_hqtel"]
 
 [node name="Player" type="Node2D" unique_id=1826607124]
 script = ExtResource("1_i3pqv")
@@ -15,7 +14,3 @@ texture = ExtResource("2_i3pqv")
 position = Vector2(-3, -1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=279653819]
-
-[node name="LifeBar" parent="." unique_id=24104503 instance=ExtResource("4_hqtel")]
-position = Vector2(200, 100)
-scale = Vector2(0.77006614, 0.56860715)
