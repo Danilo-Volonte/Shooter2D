@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cn5o4mpdx4ylx"]
+
+[ext_resource type="Texture2D" uid="uid://jw4cb6v187nh" path="res://Car.png" id="1_7822p"]
+
+[node name="Car" type="Node2D" unique_id=1896356359]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=707715770]
+rotation = 1.5707964
+texture = ExtResource("1_7822p")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1587290801]

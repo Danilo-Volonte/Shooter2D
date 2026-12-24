@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cd0rnh8bxestd"]
+
+[ext_resource type="Texture2D" uid="uid://bl5lw853upxht" path="res://track_map.svg" id="1_0pjtc"]
+[ext_resource type="PackedScene" uid="uid://cn5o4mpdx4ylx" path="res://car.tscn" id="2_4qhbo"]
+
+[node name="Mappa" type="Node2D" unique_id=870608124]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1292013603]
+texture = ExtResource("1_0pjtc")
+
+[node name="Car" parent="." unique_id=1896356359 instance=ExtResource("2_4qhbo")]
