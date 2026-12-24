@@ -8,4 +8,4 @@
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1292013603]
 texture = ExtResource("1_0pjtc")
 
-[node name="Car" parent="." unique_id=1896356359 instance=ExtResource("2_4qhbo")]
+[node name="Player" parent="." unique_id=9225556 instance=ExtResource("2_4qhbo")]
