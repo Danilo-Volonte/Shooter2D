@@ -1,0 +1,30 @@
+ASSET GRID CUTTER // ASSET PACKAGE
+=================================
+Package: Life bar diferent version
+Created: 2026-11-14 16:13:40
+Asset count: 10
+Category: UI
+Version: 1.0.0
+Author: Dariodoky
+License: Dariodoky
+Tags: ui
+Description:
+  # Fantasy Health Bars UI Pack – 10 Unique Designs  Upgrade your game's interface with **10 highly detailed fantasy and sci-fi health bar designs**, created for developers who want their game UI to stand out.  This collection features ten visually distinct health bars, each with its own theme, decorative elements, materials, colors, and glowing effects. From dark gothic ornaments and demonic skulls to magical crystals, ancient mechanisms, icy dragons, and futuristic energy systems, every design brings a different atmosphere to your game's interface.  ## Included Designs  - 10 unique health bar designs - Gothic Blood Bar – dark metal, skull decorations, and crimson energy - Arcane Crystal Bar – purple crystals and magical energy - Steampunk Bar – brass mechanisms, gears, and industrial details - Nature Bar – enchanted vines, leaves, and green energy - Frost Dragon Bar – icy spikes, frozen textures, and blue energy - Cyberpunk Bar – futuristic metallic frames and neon effects - Necromantic Bar – skull ornaments and supernatural purple flames - Celestial Bar – golden wings, radiant light, and divine ornaments - Toxic Bar – poisonous green energy and organic details - Void Bar – dark crimson energy and mysterious supernatural effects  ## Features  - Highly detailed decorative borders - Unique visual identities for every design - Different fantasy, gothic, mechanical, and futuristic themes - Glowing energy effects and elaborate ornaments - Suitable for RPG interfaces and HUD systems - Designed to give health indicators more personality than simple rectangular bars  ## Perfect For  These assets are suitable for RPGs, MMORPGs, action games, fantasy adventures, dungeon crawlers, roguelikes, survival games, boss health interfaces, character HUDs, and other 2D game projects.  Use them for player health, enemy health, boss health, special character  the icon grid and all assets was cut using a custom program im working on right now it will be the best tool for asset all makers and more
+Output size: 128 x 128 px
+
+PACKAGE CONTENTS
+-----------------
+Assets/UI/
+  Bar_001.png
+  Bar_002.png
+  Bar_003.png
+  Bar_004.png
+  Bar_005.png
+  Bar_006.png
+  Bar_007.png
+  Bar_008.png
+  Bar_009.png
+  Bar_010.png
+
+Source/
+  Grid.png

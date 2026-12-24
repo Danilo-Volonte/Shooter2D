@@ -1,11 +1,18 @@
-[gd_scene format=3 uid="uid://cijfvbn8uvvkw"]
+[gd_scene format=3 uid="uid://cbhd5ha5dtebe"]
 
-[ext_resource type="Script" uid="uid://doitljb0pi566" path="res://gun.gd" id="1_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://diafexupj8qft" path="res://gun.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://h166vnur43nt" path="res://track_map.svg" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://c5m0bsdgrmn3e" path="res://car.tscn" id="2_0xm2m"]
 
-[node name="Gun" type="Node2D" unique_id=2101467815]
-script = ExtResource("1_0xm2m")
+[node name="Main" type="Node2D" unique_id=2113705982]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1514215509]
-position = Vector2(322, 150)
+[node name="Map" type="Node2D" parent="." unique_id=830418816]
+z_index = -2
+
+[node name="Sprite2D" type="Sprite2D" parent="Map" unique_id=1989731712]
+
+[node name="TrackMap" type="Sprite2D" parent="Map" unique_id=86112860]
+position = Vector2(921, 61)
+scale = Vector2(1.1474955, 1.3323163)
 texture = ExtResource("1_ig7tw")
+
+[node name="Car" parent="." unique_id=940118350 instance=ExtResource("2_0xm2m")]
