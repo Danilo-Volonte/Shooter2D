@@ -18,6 +18,7 @@ func _process(delta: float) -> void:
 		
 	if(Input.is_action_pressed("shoot")):
 		var bulletInstance = bullet.instantiate()
-		get_tree().root.add_child(bulletInstance)
+		bulletInstance.direction = global_position.direction_to(get_global_mouse_position())
+		bulletInstance.rotation = bulletInstance.direction.angle()
+		get_tree().current_scene.add_child(bulletInstance)
 		bulletInstance.global_position = global_position
-		bulletInstance.rotation = rotation
