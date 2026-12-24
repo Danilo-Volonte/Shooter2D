@@ -1,11 +1,22 @@
 [gd_scene format=3 uid="uid://cn5o4mpdx4ylx"]
 
 [ext_resource type="Texture2D" uid="uid://jw4cb6v187nh" path="res://Car.png" id="1_7822p"]
+[ext_resource type="Script" uid="uid://ohwl2vjkfkqs" path="res://car.gd" id="1_uoj53"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_th1vx"]
+radius = 30.0
+height = 128.0
 
 [node name="Car" type="Node2D" unique_id=1896356359]
+script = ExtResource("1_uoj53")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=707715770]
 rotation = 1.5707964
 texture = ExtResource("1_7822p")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1587290801]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1308414602]
+position = Vector2(0, 1)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_th1vx")
