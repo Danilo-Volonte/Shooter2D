@@ -11,6 +11,7 @@ extends CharacterBody2D
 @export var slip_speed = 400  # Speed above which the car's traction decreases (for drifting)
 @export var traction_fast = 2.5  # Traction factor when the car is moving fast (affects control)
 @export var traction_slow = 10  # Traction factor when the car is moving slow (affects control)
+@export var engine_brake: float = 1.0  # quanta velocità perde ogni secondo
 
 var wheel_base = 65  # Distance between the front and back axle of the car
 var acceleration = Vector2.ZERO  # Current acceleration vector
@@ -19,9 +20,10 @@ var steer_direction  # Current direction of steering
 
 @export var is_active = false
 
+func _ready():
+	print(name, " steering_angle = ", steering_angle)
+
 func _physics_process(delta: float) -> void:
-	if Input.is_action_pressed("right"):
-		print("destra")
 	if is_active:
 		$Camera2D.enabled = true
 		acceleration = Vector2.ZERO
@@ -48,11 +50,14 @@ func get_input():
 	# If brake is pressed, apply braking force
 	if Input.is_action_pressed("brake"):
 		acceleration = transform.x * braking
-
+	# if no acceleration the engine brake
+	if not Input.is_action_pressed("go"):
+		velocity = velocity.move_toward(Vector2.ZERO, engine_brake)
+		
 #Function to apply friction forces to the car, making it 'slide' to a halt
 func apply_friction(delta):
 	# If there is no input and speed is very low, just stop to prevent endless sliding
-	if acceleration == Vector2.ZERO and velocity.length() < 50:
+	if acceleration == Vector2.ZERO and velocity.length() < 100:
 		velocity = Vector2.ZERO
 	# Calculate friction force and air drag based on current velocity, and apply it
 	var friction_force = velocity * friction * delta
@@ -61,6 +66,7 @@ func apply_friction(delta):
 	acceleration += drag_force + friction_force
 
 	
+		
 # Function to calculate the steering effect
 func calculate_steering(delta):
 	# Calculate the positions of the rear and front wheel
@@ -83,10 +89,12 @@ func calculate_steering(delta):
 	# If not braking (d > 0), adjust the car velocity smoothly towards the new heading
 	if d > 0:
 		velocity = lerp(velocity, new_heading * velocity.length(), traction * delta)
-
+	
 	# If braking (d < 0), reverse the direction and limit the speed
 	if d < 0:
 		velocity = -new_heading * min(velocity.length(), max_speed_reverse)
 
+	if d == 0:
+		velocity = Vector2(0,0)
 	# Update the car's rotation to face in the direction of the new heading
 	rotation = new_heading.angle()

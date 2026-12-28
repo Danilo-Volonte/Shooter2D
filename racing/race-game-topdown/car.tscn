@@ -5,6 +5,7 @@
 
 [node name="Player" type="CharacterBody2D" unique_id=9225556]
 script = ExtResource("1_uoj53")
+
 is_active = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1462414272]
