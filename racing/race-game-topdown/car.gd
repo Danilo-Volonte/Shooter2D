@@ -20,8 +20,7 @@ var steer_direction  # Current direction of steering
 
 @export var is_active = false
 
-func _ready():
-	print(name, " steering_angle = ", steering_angle)
+
 
 func _physics_process(delta: float) -> void:
 	if is_active:

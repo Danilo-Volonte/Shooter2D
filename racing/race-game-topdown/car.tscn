@@ -3,9 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://jw4cb6v187nh" path="res://Car.png" id="1_7822p"]
 [ext_resource type="Script" uid="uid://ohwl2vjkfkqs" path="res://car.gd" id="1_uoj53"]
 
-[node name="Player" type="CharacterBody2D" unique_id=9225556]
+[node name="Car" type="CharacterBody2D" unique_id=9225556]
 script = ExtResource("1_uoj53")
-
 is_active = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1462414272]

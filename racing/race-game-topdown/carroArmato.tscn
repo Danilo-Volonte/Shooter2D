@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bgsn6b8wwxkym"]
+
+[ext_resource type="Script" uid="uid://bdg4qwbf2mgbe" path="res://carro_armato.gd" id="1_mcf74"]
+[ext_resource type="Texture2D" uid="uid://jw4cb6v187nh" path="res://Car.png" id="2_gpl2s"]
+
+[node name="Node2D" type="CharacterBody2D" unique_id=1056782525]
+script = ExtResource("1_mcf74")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1912000957]
+rotation = 1.5707964
+texture = ExtResource("2_gpl2s")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=626490609]
